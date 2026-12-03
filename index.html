@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>WAR IN THE WORLD: FUTURE FRONT</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #000; font-family: sans-serif; }
+    canvas { display: block; }
+    #hud { position: fixed; top: 12px; left: 12px; color: #9fe; font-size: 14px; pointer-events: none; text-shadow: 0 0 4px #000; }
+    #crosshair { position: fixed; top: 50%; left: 50%; width: 8px; height: 8px; margin: -4px 0 0 -4px; border: 1px solid #fff; border-radius: 50%; pointer-events: none; }
+  </style>
+</head>
+<body>
+  <div id="hud">WAR IN THE WORLD: FUTURE FRONT — cliquer pour jouer</div>
+  <div id="crosshair"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
